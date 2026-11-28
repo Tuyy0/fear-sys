@@ -1,4 +1,4 @@
-### Eae! Sou o **Fear** 👋
+### Eae! Sou o **Tuy** 👋
 
 - 🤖 Clube de robotica **INSABOTS**
 - 🌱 Programador iniciante
